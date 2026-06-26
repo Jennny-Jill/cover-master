@@ -1,0 +1,7 @@
+﻿version: 1
+app_version: cover-master v1.0
+interface:
+  display_name: "🎨 封面大师"
+  short_description: "高质量自媒体封面生成 - 30+专业提示词模板，多平台适配，gpt-image-2引擎"
+  default_prompt: "帮我生成一张小红书封面，主题是副业赚钱"
+description: "用Codex内置gpt-image-2引擎生成专业自媒体封面，支持头条/小红书/百家号/公众号等平台"
